@@ -1,0 +1,3 @@
+#base=dialog-shadcn
+
+dialog.css

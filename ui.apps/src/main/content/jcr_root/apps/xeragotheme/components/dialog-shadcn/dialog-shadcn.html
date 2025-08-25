@@ -1,0 +1,41 @@
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html"
+     data-sly-call="{clientlib.css @ categories='xeragotheme.dialog-shadcn'}" />
+<sly data-sly-call="{clientlib.js  @ categories='xeragotheme.dialog-shadcn'}" />
+
+<sly data-sly-use.dialogModel="{com.theme.xerago.core.models.DialogModel}" />
+
+<div class="shadcn-dialog" data-dialog
+     data-size="${dialogModel.size}"
+     data-open-on-load="${dialogModel.openOnLoad}"
+     data-dismissible="${dialogModel.dismissible}"
+     data-overlay="${dialogModel.overlay}">
+
+  <button class="shadcn-trigger" data-trigger>
+    ${dialogModel.triggerText}
+  </button>
+
+  <div class="shadcn-overlay" data-overlay-el hidden></div>
+
+  <div class="shadcn-content" role="dialog" aria-modal="true" hidden data-content>
+    <header class="shadcn-header">
+      <sly data-sly-test="${dialogModel.showIcon}">
+        <span class="shadcn-icon" data-icon>${dialogModel.iconName}</span>
+      </sly>
+      <h3 class="shadcn-title">${dialogModel.title}</h3>
+      <button class="shadcn-close" data-close aria-label="Close">×</button>
+    </header>
+
+    <div class="shadcn-body">
+      <p class="shadcn-description">${dialogModel.description}</p>
+    </div>
+
+    <footer class="shadcn-footer">
+      <sly data-sly-test="${dialogModel.primaryLabel}">
+        <a class="btn btn-primary" href="${dialogModel.primaryHref}">${dialogModel.primaryLabel}</a>
+      </sly>
+      <sly data-sly-test="${dialogModel.secondaryLabel}">
+        <a class="btn btn-secondary" href="${dialogModel.secondaryHref}">${dialogModel.secondaryLabel}</a>
+      </sly>
+    </footer>
+  </div>
+</div>

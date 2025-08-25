@@ -1,0 +1,3 @@
+#base=accordion-shadcn
+
+accordion.css
