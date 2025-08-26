@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+          xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+          jcr:primaryType="nt:unstructured"
+          jcr:title="Accordion"
+          sling:resourceType="cq/gui/components/authoring/dialog">
+  <content jcr:primaryType="nt:unstructured"
+           sling:resourceType="granite/ui/components/coral/foundation/tabs">
+    <items jcr:primaryType="nt:unstructured">
+      <!-- Items Tab -->
+      <itemsTab jcr:primaryType="nt:unstructured"
+               jcr:title="Items"
+               sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+          <accordionItems jcr:primaryType="nt:unstructured"
+                         sling:resourceType="granite/ui/components/coral/foundation/form/multifield"
+                         fieldLabel="Accordion Items"
+                         composite="true"
+                         name="./items">
+            <field jcr:primaryType="nt:unstructured"
+                   sling:resourceType="granite/ui/components/coral/foundation/form/fieldset">
+              <items jcr:primaryType="nt:unstructured">
+                <title jcr:primaryType="nt:unstructured"
+                       fieldLabel="Accordion Section Title"
+                       name="./title"
+                       required="true"
+                       sling:resourceType="granite/ui/components/coral/foundation/form/textfield"/>
+              </items>
+            </field>
+          </accordionItems>
+        </items>
+      </itemsTab>
+      <!-- Properties Tab -->
+      <propertiesTab jcr:primaryType="nt:unstructured"
+                    jcr:title="Properties"
+                    sling:resourceType="granite/ui/components/coral/foundation/container">
+        <items jcr:primaryType="nt:unstructured">
+          <contextTitleHeadingLevel jcr:primaryType="nt:unstructured"
+                                   fieldLabel="Accordion Context Title Heading Level"
+                                   name="./contextTitleHeadingLevel"
+                                   sling:resourceType="granite/ui/components/coral/foundation/form/select">
+            <items jcr:primaryType="nt:unstructured">
+              <h2 jcr:primaryType="nt:unstructured" text="H2" value="h2"/>
+              <h3 jcr:primaryType="nt:unstructured" text="H3" value="h3"/>
+              <h4 jcr:primaryType="nt:unstructured" text="H4" value="h4"/>
+              <h5 jcr:primaryType="nt:unstructured" text="H5" value="h5"/>
+              <h6 jcr:primaryType="nt:unstructured" text="H6" value="h6"/>
+            </items>
+          </contextTitleHeadingLevel>
+          <contextTitle jcr:primaryType="nt:unstructured"
+                       fieldLabel="Accordion Context Title"
+                       name="./contextTitle"
+                       sling:resourceType="granite/ui/components/coral/foundation/form/textfield"/>
+          <contextShortDescription jcr:primaryType="nt:unstructured"
+                                  fieldLabel="Accordion Context Short Description"
+                                  name="./contextShortDescription"
+                                  sling:resourceType="granite/ui/components/coral/foundation/form/textarea"/>
+          <itemTitleHeadingLevel jcr:primaryType="nt:unstructured"
+                                fieldLabel="Accordion Title Heading Level"
+                                name="./itemTitleHeadingLevel"
+                                sling:resourceType="granite/ui/components/coral/foundation/form/select">
+            <items jcr:primaryType="nt:unstructured">
+              <h2 jcr:primaryType="nt:unstructured" text="H2" value="h2"/>
+              <h3 jcr:primaryType="nt:unstructured" text="H3" value="h3"/>
+              <h4 jcr:primaryType="nt:unstructured" text="H4" value="h4"/>
+              <h5 jcr:primaryType="nt:unstructured" text="H5" value="h5"/>
+              <h6 jcr:primaryType="nt:unstructured" text="H6" value="h6"/>
+            </items>
+          </itemTitleHeadingLevel>
+          <openAccordions jcr:primaryType="nt:unstructured"
+                         fieldLabel="Open Accordions"
+                         name="./openAccordions"
+                         value="false"
+                         sling:resourceType="granite/ui/components/coral/foundation/form/checkbox"/>
+        </items>
+      </propertiesTab>
+    </items>
+  </content>
+</jcr:root>

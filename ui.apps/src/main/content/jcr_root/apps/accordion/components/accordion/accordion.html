@@ -1,0 +1,26 @@
+
+
+
+<sly data-sly-test.contextTitle="${properties.contextTitle}">
+  <${properties.contextTitleHeadingLevel || 'h2'} class="accordion-context-title">${contextTitle @ context='html'}</${properties.contextTitleHeadingLevel || 'h2'}>
+</sly>
+<sly data-sly-test.contextShortDescription="${properties.contextShortDescription}">
+  <div class="accordion-context-description">${contextShortDescription @ context='html'}</div>
+</sly>
+<div class="accordion" data-sly-list.item="${properties.items}">
+  <button class="accordion-header${properties.openAccordions ? ' active' : ''}">
+    <${properties.itemTitleHeadingLevel || 'h3'}>${item.title @ context='html'}</${properties.itemTitleHeadingLevel || 'h3'}>
+  </button>
+  <div class="accordion-content${properties.openAccordions ? ' open' : ''}">
+    <sly data-sly-resource="${item['container'] @ resourceType='wcm/foundation/components/parsys'}"></sly>
+  </div>
+</div>
+<script>
+  document.querySelectorAll('.accordion-header').forEach(btn => {
+    btn.addEventListener('click', function() {
+      this.classList.toggle('active');
+      let content = this.nextElementSibling;
+      content.classList.toggle('open');
+    });
+  });
+</script>

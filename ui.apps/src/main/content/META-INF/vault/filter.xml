@@ -3,4 +3,6 @@
     <filter root="/apps/xeragotheme/clientlibs"/>
     <filter root="/apps/xeragotheme/components"/>
     <filter root="/apps/xeragotheme/i18n"/>
+    <filter root="/apps/accordion"/>
+    <filter root="/apps/accordion/components/accordion"/>
 </workspaceFilter>

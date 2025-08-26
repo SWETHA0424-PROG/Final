@@ -1,0 +1,16 @@
+.accordion-header {
+  font-size: 1.2em;
+  margin: 1em 0;
+  cursor: pointer;
+  background: #eee;
+  border: 2px solid #888;
+  border-radius: 6px;
+  padding: 0.5em 1em;
+}
+.accordion-content {
+  display: none;
+  margin-bottom: 1em;
+}
+.accordion-header.active + .accordion-content {
+  display: block;
+}
