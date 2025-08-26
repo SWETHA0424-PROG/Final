@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShadCN Accordion Sample</title>
+    <link rel="stylesheet" href="ui.apps/src/main/content/jcr_root/apps/xeragotheme/components/shadcn-accordion/clientlibs/accordion.css">
+</head>
+<body>
+    <div style="max-width: 600px; margin: 50px auto; padding: 20px;">
+        <h1>ShadCN Accordion Component Sample</h1>
+        
+        <div class="shadcn-accordion" data-accordion data-default-open="item1" data-allow-multiple="false">
+            <div class="accordion-item" data-accordion-item>
+                <button class="accordion-trigger" data-accordion-trigger aria-expanded="false">
+                    <span class="accordion-title">Item 1</span>
+                    <svg class="accordion-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="accordion-content" data-accordion-content>
+                    <div class="accordion-body">
+                        <p>This is the content for Item 1. When you click on Item 1, it will show:</p>
+                        <ul>
+                            <li>Item 1</li>
+                            <li>Item 2</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item" data-accordion-item>
+                <button class="accordion-trigger" data-accordion-trigger aria-expanded="false">
+                    <span class="accordion-title">Item 2</span>
+                    <svg class="accordion-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <div class="accordion-content" data-accordion-content>
+                    <div class="accordion-body">
+                        <p>This is the content for Item 2. When you click on Item 2, it will show:</p>
+                        <ul>
+                            <li>Item 1</li>
+                            <li>Item 2</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div style="margin-top: 30px; padding: 20px; background-color: #f8f9fa; border-radius: 8px;">
+            <h3>Component Features:</h3>
+            <ul>
+                <li>✅ ShadCN-inspired design with smooth animations</li>
+                <li>✅ Accessible keyboard navigation (Arrow keys, Enter, Space, Home, End)</li>
+                <li>✅ Configurable default open state</li>
+                <li>✅ Option to allow multiple items open at once</li>
+                <li>✅ Dark mode support</li>
+                <li>✅ AEM author dialog for content management</li>
+                <li>✅ Responsive design</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="ui.apps/src/main/content/jcr_root/apps/xeragotheme/components/shadcn-accordion/clientlibs/accordion.js"></script>
+</body>
+</html>

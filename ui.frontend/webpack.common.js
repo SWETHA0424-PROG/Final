@@ -35,12 +35,6 @@ module.exports = {
                 use: [
                     {
                         loader: 'ts-loader'
-                    },
-                    {
-                        loader: 'glob-import-loader',
-                        options: {
-                            resolve: resolve
-                        }
                     }
                 ]
             },
@@ -66,12 +60,6 @@ module.exports = {
                     },
                     {
                         loader: 'sass-loader',
-                    },
-                    {
-                        loader: 'glob-import-loader',
-                        options: {
-                            resolve: resolve
-                        }
                     }
                 ]
             }

@@ -3,5 +3,4 @@
 import "./main.scss";
 
 // Javascript or Typescript
-import "./**/*.ts";
-import '../components/**/*.js';
+import '../components/_helloworld.js';

@@ -1,13 +1,19 @@
 {
     "compilerOptions": {
         "target": "es5",
-        "module": "es6",
-        "baseUrl": "../ui.frontend",
+        "module": "commonjs",
+        "baseUrl": ".",
         "removeComments": true,
         "allowJs": true,
         "preserveConstEnums": true,
         "allowSyntheticDefaultImports": true,
-        "sourceMap": true
+        "sourceMap": true,
+        "esModuleInterop": true,
+        "moduleResolution": "node",
+        "lib": ["es5", "es6", "dom"],
+        "strict": false,
+        "skipLibCheck": true
     },
-    "include": [ "./src/**/*.ts" ]
+    "include": [ "./src/**/*.ts", "./src/**/*.js" ],
+    "exclude": [ "node_modules", "dist" ]
 }
